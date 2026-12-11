@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://curious-douhua-a438a2.netlify.app/sitemap.xml

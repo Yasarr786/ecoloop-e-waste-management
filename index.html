@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EcoLoop — Smart E-Waste Management | SRM Project</title>
+<meta name="description" content="EcoLoop is an e-waste management web app: users request pickups, collectors collect and recycle, and everyone tracks each step. College project, SRM Institute of Science and Technology.">
+<meta name="keywords" content="EcoLoop, EcoLoop SRM, e-waste management, e-waste recycling app, SRM project">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://curious-douhua-a438a2.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EcoLoop">
+<meta property="og:title" content="EcoLoop — Smart E-Waste Management">
+<meta property="og:description" content="Register e-waste, get it collected and track recycling. SRM college project.">
+<meta property="og:url" content="https://curious-douhua-a438a2.netlify.app/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"EcoLoop","alternateName":"EcoLoop SRM","url":"https://curious-douhua-a438a2.netlify.app/","applicationCategory":"EnvironmentalApplication","description":"E-waste management web app connecting users with collectors and tracking recycling. SRM Institute of Science and Technology college project.","inLanguage":"en"}</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="sticky z-30 border-b border-emerald-100 bg-white/95 backdrop-blur" style="top:env(safe-area-inset-top,0px)">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+    <a href="#home" class="flex items-center gap-2 font-display text-xl font-bold text-emerald-800"><span class="grid h-8 w-8 place-items-center rounded-lg bg-emerald-600 text-white">♻</span>EcoLoop</a>
+    <nav id="nav" class="hidden gap-1 text-sm font-medium lg:flex"></nav>
+    <div id="auth" class="hidden items-center gap-2 lg:flex"></div><button id="menuBtn" class="btn btn-o lg:hidden" aria-label="Open menu" aria-expanded="false">Menu</button>
+  </div>
+  <nav id="mnav" class="hidden flex-col border-t border-emerald-100 px-4 py-2 lg:hidden"></nav>
+</header>
+<noscript><h1>EcoLoop — Smart E-Waste Management</h1><p>EcoLoop is an e-waste management web app built as a college project at SRM Institute of Science and Technology. Users register old phones, laptops and batteries, collectors accept pickup requests in their area, and every step from pickup to recycling is tracked. Please enable JavaScript to use the app.</p></noscript>
+<main id="app" class="mx-auto max-w-6xl px-4 py-8"></main>
+<footer class="mt-12 border-t border-emerald-100 bg-white">
+  <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-sm text-emerald-900/70 md:flex-row md:justify-between">
+    <p><b class="font-display text-emerald-800">EcoLoop</b> — Recycle Smarter. Live Greener.</p>
+    <p>Course prototype. Data stays in your browser. Centres and status changes are simulated demos.</p>
+  </div>
+</footer>
+<div id="toast" class="fixed bottom-5 left-1/2 z-50 hidden -translate-x-1/2 rounded-xl bg-emerald-900 px-4 py-2 text-white shadow-lg" role="status"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

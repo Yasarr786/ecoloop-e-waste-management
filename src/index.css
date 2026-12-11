@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--ink:#10261c;--em:#047857;--mint:#d1fae5;--paper:#f6faf7}
+body{background:var(--paper);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif}
+.card{background:#fff;border:1px solid #dcebe2;border-radius:1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:.75rem;padding:.6rem 1.1rem;font-weight:600;transition:background .15s}
+.btn-p{background:var(--em);color:#fff}.btn-p:hover{background:#065f46}
+.btn-o{border:1px solid #9fcbb5;background:#fff}.btn-o:hover{background:var(--mint)}
+.inp{width:100%;border:1px solid #bcd8c8;border-radius:.7rem;padding:.55rem .75rem;background:#fff}
+.inp:focus,.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--em);outline-offset:2px}
+.swap{animation:sw .3s ease}@keyframes sw{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.swap{animation:none}}
+.overflow-box{overflow-x:auto}
